@@ -7,7 +7,9 @@
 1. **Space Shooter** — аркадная игра на `pygame` с графикой, звуком и обработкой столкновений.
 2. **Парсер данных** — сбор новостей через JSON API и товаров из HTML-каталога с помощью `requests` и `BeautifulSoup`.
 
-![Space Shooter — игровой процесс](game/screenshot-game.png)
+| Игровой процесс | Логотип, нарисованный turtle |
+| --- | --- |
+| ![Space Shooter](game/screenshot-game.png) | ![Логотип Space Shooter](game/turtle-logo.png) |
 
 ## Структура
 
@@ -15,16 +17,27 @@
 .
 ├── game/
 │   ├── game_simple.py      # игра Space Shooter (pygame)
-│   ├── turtle_logo.py      # заставка для игры (turtle)
+│   ├── turtle_logo.py      # логотип игры (turtle)
 │   ├── player.jpg          # спрайт игрока
 │   ├── music.wav           # фоновая музыка
 │   ├── shoot.wav / hit.wav / bonus.wav
-│   └── screenshot-game.png # скриншот игры
+│   ├── screenshot-game.png # кадр игры
+│   └── turtle-logo.png     # логотип, снятый при запуске turtle_logo.py
 ├── parser/
 │   └── main.py             # парсеры PRZK (JSON API) и enter.kg (HTML)
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
+
+## Отдельные репозитории проектов
+
+Эти же проекты оформлены как самостоятельные работы:
+
+- [`imanl-afk/space-shooter`](https://github.com/imanl-afk/space-shooter) — игра Space Shooter и логотип на turtle;
+- [`imanl-afk/data-parser`](https://github.com/imanl-afk/data-parser) — парсеры JSON API и HTML-каталога.
+
+Этот репозиторий остаётся общей папкой учебных работ по Python и ООП.
 
 ## 1. Space Shooter
 
@@ -51,7 +64,7 @@ cd game
 python game_simple.py
 ```
 
-Заставку можно открыть отдельно:
+Логотип игры можно открыть отдельно (скриншот — `game/turtle-logo.png`):
 
 ```bash
 cd game

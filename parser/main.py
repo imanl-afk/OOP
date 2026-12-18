@@ -76,6 +76,16 @@ def parsing_enter():
         raise Exception(f'Ошибка парсинга! Код: {response.status_code}')
 
 
-# if __name__ == '__main__':
-#     for item in parsing_enter():
-#         print(item)
+if __name__ == '__main__':
+    import json
+    import sys
+
+    # Чтобы русский текст корректно печатался в Windows-консоли.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
+    print("PRZK — последние новости:")
+    print(json.dumps(parsing_przk()[:3], ensure_ascii=False, indent=2))
+
+    print("\nenter.kg — первые товары раздела «Мониторы»:")
+    print(json.dumps(parsing_enter()[:3], ensure_ascii=False, indent=2))
